@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./layout.css" />
+    <link rel="stylesheet" href="./style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-[#1f0752]">
+   <div class="flex justify-center items-center">
+    <audio src="./audios/GALA - Freed From Desire (Lyrics).mp3" id="audio"></audio>
+    <div class="iphone  w-[260px] h-[500px] rounded-[28px] border-[5px] border-black bg-gradient-to-b from-[#42047e] to-[#07f49e] p-3 flex flex-col mt-[110px] items-center">
+
+    <div class="head  flex items-center w-full text-white">
+
+  
+  <div class="flex-1">
+    <p class="text-[12px]">19:51</p>
+  </div>
+
+ 
+  <div class="flex justify-center flex-1">
+    <div class="cam bg-black w-[70px] h-[20px] rounded-[10px]"></div>
+  </div>
+
+  
+  <div class="flex gap-0.5 justify-end flex-1 text-[12px]">
+    <i class="fa-solid fa-signal"></i>
+    <i class="fa-solid fa-wifi"></i>
+    <i class="fa-solid fa-battery-full"></i>
+  </div>
+
+</div>
+
+<p class="text-[white] text-[20px] mt-[10px]">Favorites
+   <i class="fa-solid fa-caret-down text-[20px]"></i>
+</p>
+
+<div class="info flex flex-col w-full items-center" id="musicBody">
+  
+</div>
+  <div class="w-full">
+     <input type="range" min="0" max="0" value="0" class="range blue " id="range" />
+   <p class="mt-[30px] ml-[10px] text-[12px] text-[white]" id="time">00:00</p>
+  </div>
+
+  
+
+   <div class="  text-[20px] gap-2 ">
+          <i class="fa-solid fa-backward text-[midnightblue] cursor-pointer buttons"></i>
+          <i class="fa-solid fa-play text-[midnightblue] cursor-pointer buttons"></i>
+          <i class="fa-solid fa-pause text-[midnightblue] cursor-pointer buttons" style="display: none;"></i>
+          <i class="fa-solid fa-forward text-[midnightblue] cursor-pointer buttons"></i>
+        </div>
+</div>
+
+   </div>
+   
+   
+
+    <script src="./data.js" type="module"></script>
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
